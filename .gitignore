@@ -133,3 +133,6 @@ dmypy.json
 
 # Configuration files
 *.ini
+
+# Books
+*.pdf
