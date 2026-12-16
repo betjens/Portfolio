@@ -22,6 +22,7 @@ docker run -it ^
 - In jupyter, in the kernel selection use existing server and paste the url
  and credential info generated.
 
+> **Note**:  api key varies, so you need to provide updated api key each time.
 
 # Links
 
