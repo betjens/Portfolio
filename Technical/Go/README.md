@@ -11,7 +11,12 @@
 - Get docker to run it and get url and credential info
 
 ```
-docker run -it -p 8888:8888 gopherdata/gophernotes
+docker pull janpfeifer/gonb_jupyterlab:latest
+docker run -it ^
+  --name gonb ^
+  -p 127.0.0.1:8888:8888 ^
+  -v "C:\Dev\Portfolio\Technical\Go\autostart.sh:/autostart.sh:ro" ^
+  janpfeifer/gonb_jupyterlab:latest
 ```
 
 - In jupyter, in the kernel selection use existing server and paste the url
@@ -20,4 +25,4 @@ docker run -it -p 8888:8888 gopherdata/gophernotes
 
 # Links
 
-- https://docs.python.org/3/s
+- https://go.dev/doc/
